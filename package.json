@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0",
+  "name": "sqlite-explorer-plugin",
+  "displayName": "SQLite Database Explorer",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "extensionKind": "plugins",
+  "category": "devtools",
+  "publisher": "ostrojs",
+  "publisherTier": "official_default",
+  "removable": true,
+  "audience": "system_only",
+  "trustStatus": "verified_official",
+  "description": "Interactive SQLite schema browser, SQL query editor with autocomplete, and tabular result viewer for Ostro Cowork's local database.",
+  "main": "extension.js",
+  "ui": "ui.js",
+  "permissions": [
+    "ui.drawer"
+  ],
+  "contributes": {
+    "settingsMenu": {
+      "enabled": true,
+      "optional": true,
+      "label": "Database & Traces",
+      "icon": "database",
+      "order": 95
+    },
+    "drawer": "sqlite-explorer",
+    "rightSection": true,
+    "tray": false,
+    "launcher": {
+      "label": "SQLite Explorer",
+      "icon": "database",
+      "primary": false,
+      "command": "sqlite-explorer.open"
+    },
+    "views": [
+      {
+        "id": "sqlite-explorer",
+        "slot": "chat.drawer",
+        "title": "SQLite Explorer"
+      }
+    ],
+    "commands": [
+      "sqlite-explorer.open"
+    ]
+  },
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/sqlite-explorer-plugin#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/sqlite-explorer-plugin/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/sqlite-explorer-plugin.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/sqlite-explorer-plugin"
+  }
+}
